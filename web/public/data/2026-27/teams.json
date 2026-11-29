@@ -17,8 +17,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 99,
-      "stateClass": 3,
+      "stateOverall": 97,
+      "stateClass": 2,
       "national": null
     },
     "stats": {
@@ -74,8 +74,8 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 60,
-      "stateClass": 2,
+      "stateOverall": 62,
+      "stateClass": 1,
       "national": null
     },
     "stats": {
@@ -188,7 +188,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 123,
+      "stateOverall": 124,
       "stateClass": 5,
       "national": null
     },
@@ -245,7 +245,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 136,
+      "stateOverall": 142,
       "stateClass": 6,
       "national": null
     },
@@ -302,7 +302,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 147,
+      "stateOverall": 148,
       "stateClass": 7,
       "national": null
     },
@@ -359,8 +359,8 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 59,
-      "stateClass": 1,
+      "stateOverall": 98,
+      "stateClass": 3,
       "national": null
     },
     "stats": {
@@ -416,7 +416,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 222,
+      "stateOverall": 223,
       "stateClass": 17,
       "national": null
     },
@@ -758,8 +758,8 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 242,
-      "stateClass": 23,
+      "stateOverall": 243,
+      "stateClass": 24,
       "national": null
     },
     "stats": {
@@ -1097,7 +1097,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 152,
+      "stateOverall": 153,
       "stateClass": 8,
       "national": null
     },
@@ -1724,8 +1724,8 @@
       "losses": 9
     },
     "rankings": {
-      "stateOverall": 243,
-      "stateClass": 24,
+      "stateOverall": 242,
+      "stateClass": 23,
       "national": null
     },
     "stats": {
@@ -2063,8 +2063,8 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 55,
-      "stateClass": 4,
+      "stateOverall": 52,
+      "stateClass": 3,
       "national": null
     },
     "stats": {
@@ -2121,7 +2121,7 @@
     },
     "rankings": {
       "stateOverall": 51,
-      "stateClass": 3,
+      "stateClass": 2,
       "national": null
     },
     "stats": {
@@ -2177,7 +2177,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 80,
+      "stateOverall": 81,
       "stateClass": 7,
       "national": null
     },
@@ -2348,8 +2348,8 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 174,
-      "stateClass": 20,
+      "stateOverall": 173,
+      "stateClass": 19,
       "national": null
     },
     "stats": {
@@ -2405,7 +2405,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 69,
+      "stateOverall": 66,
       "stateClass": 5,
       "national": null
     },
@@ -2462,7 +2462,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 129,
+      "stateOverall": 128,
       "stateClass": 14,
       "national": null
     },
@@ -2519,7 +2519,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 185,
+      "stateOverall": 186,
       "stateClass": 25,
       "national": null
     },
@@ -2690,7 +2690,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 113,
+      "stateOverall": 111,
       "stateClass": 12,
       "national": null
     },
@@ -2804,7 +2804,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 223,
+      "stateOverall": 222,
       "stateClass": 31,
       "national": null
     },
@@ -2861,7 +2861,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 85,
+      "stateOverall": 82,
       "stateClass": 8,
       "national": null
     },
@@ -2918,7 +2918,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 155,
+      "stateOverall": 154,
       "stateClass": 17,
       "national": null
     },
@@ -2975,8 +2975,8 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 173,
-      "stateClass": 19,
+      "stateOverall": 174,
+      "stateClass": 20,
       "national": null
     },
     "stats": {
@@ -3032,7 +3032,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 70,
+      "stateOverall": 67,
       "stateClass": 6,
       "national": null
     },
@@ -3089,7 +3089,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 98,
+      "stateOverall": 99,
       "stateClass": 10,
       "national": null
     },
@@ -3146,8 +3146,8 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 48,
-      "stateClass": 2,
+      "stateOverall": 53,
+      "stateClass": 4,
       "national": null
     },
     "stats": {
@@ -3659,7 +3659,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 87,
+      "stateOverall": 86,
       "stateClass": 9,
       "national": null
     },
@@ -3773,7 +3773,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 101,
+      "stateOverall": 103,
       "stateClass": 11,
       "national": null
     },
@@ -4115,7 +4115,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 176,
+      "stateOverall": 177,
       "stateClass": 21,
       "national": null
     },
@@ -4286,7 +4286,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 84,
+      "stateOverall": 85,
       "stateClass": 8,
       "national": null
     },
@@ -4343,7 +4343,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 164,
+      "stateOverall": 165,
       "stateClass": 19,
       "national": null
     },
@@ -4457,7 +4457,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 139,
+      "stateOverall": 138,
       "stateClass": 13,
       "national": null
     },
@@ -4514,7 +4514,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 83,
+      "stateOverall": 84,
       "stateClass": 7,
       "national": null
     },
@@ -4685,7 +4685,7 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 25,
+      "stateOverall": 26,
       "stateClass": 1,
       "national": null
     },
@@ -4742,7 +4742,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 62,
+      "stateOverall": 68,
       "stateClass": 5,
       "national": null
     },
@@ -4799,7 +4799,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 107,
+      "stateOverall": 109,
       "stateClass": 10,
       "national": null
     },
@@ -4856,7 +4856,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 45,
+      "stateOverall": 46,
       "stateClass": 4,
       "national": null
     },
@@ -4913,7 +4913,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 131,
+      "stateOverall": 130,
       "stateClass": 12,
       "national": null
     },
@@ -4970,7 +4970,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 37,
+      "stateOverall": 40,
       "stateClass": 3,
       "national": null
     },
@@ -5084,8 +5084,8 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 171,
-      "stateClass": 22,
+      "stateOverall": 170,
+      "stateClass": 21,
       "national": null
     },
     "stats": {
@@ -5141,8 +5141,8 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 169,
-      "stateClass": 20,
+      "stateOverall": 172,
+      "stateClass": 23,
       "national": null
     },
     "stats": {
@@ -5312,7 +5312,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 150,
+      "stateOverall": 151,
       "stateClass": 14,
       "national": null
     },
@@ -5369,7 +5369,7 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 92,
+      "stateOverall": 91,
       "stateClass": 9,
       "national": null
     },
@@ -5426,7 +5426,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 153,
+      "stateOverall": 152,
       "stateClass": 15,
       "national": null
     },
@@ -5483,7 +5483,7 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 81,
+      "stateOverall": 80,
       "stateClass": 6,
       "national": null
     },
@@ -5654,8 +5654,8 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 172,
-      "stateClass": 23,
+      "stateOverall": 171,
+      "stateClass": 22,
       "national": null
     },
     "stats": {
@@ -5711,8 +5711,8 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 158,
-      "stateClass": 18,
+      "stateOverall": 157,
+      "stateClass": 17,
       "national": null
     },
     "stats": {
@@ -5768,7 +5768,7 @@
       "losses": 8
     },
     "rankings": {
-      "stateOverall": 154,
+      "stateOverall": 155,
       "stateClass": 16,
       "national": null
     },
@@ -5939,8 +5939,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 170,
-      "stateClass": 21,
+      "stateOverall": 169,
+      "stateClass": 20,
       "national": null
     },
     "stats": {
@@ -6224,8 +6224,8 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 157,
-      "stateClass": 17,
+      "stateOverall": 159,
+      "stateClass": 18,
       "national": null
     },
     "stats": {
@@ -6452,7 +6452,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 245,
+      "stateOverall": 244,
       "stateClass": 35,
       "national": null
     },
@@ -6509,7 +6509,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 61,
+      "stateOverall": 60,
       "stateClass": 10,
       "national": null
     },
@@ -6623,8 +6623,8 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 54,
-      "stateClass": 7,
+      "stateOverall": 59,
+      "stateClass": 9,
       "national": null
     },
     "stats": {
@@ -6680,7 +6680,7 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 39,
+      "stateOverall": 38,
       "stateClass": 5,
       "national": null
     },
@@ -6737,7 +6737,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 79,
+      "stateOverall": 78,
       "stateClass": 13,
       "national": null
     },
@@ -6794,7 +6794,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 53,
+      "stateOverall": 58,
       "stateClass": 8,
       "national": null
     },
@@ -6908,7 +6908,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 14,
+      "stateOverall": 10,
       "stateClass": 1,
       "national": null
     },
@@ -6965,8 +6965,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 58,
-      "stateClass": 9,
+      "stateOverall": 54,
+      "stateClass": 6,
       "national": null
     },
     "stats": {
@@ -7022,7 +7022,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 116,
+      "stateOverall": 117,
       "stateClass": 20,
       "national": null
     },
@@ -7136,7 +7136,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 66,
+      "stateOverall": 65,
       "stateClass": 11,
       "national": null
     },
@@ -7193,7 +7193,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 72,
+      "stateOverall": 71,
       "stateClass": 12,
       "national": null
     },
@@ -7250,7 +7250,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 38,
+      "stateOverall": 37,
       "stateClass": 4,
       "national": null
     },
@@ -7535,7 +7535,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 127,
+      "stateOverall": 129,
       "stateClass": 23,
       "national": null
     },
@@ -7592,8 +7592,8 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 90,
-      "stateClass": 15,
+      "stateOverall": 87,
+      "stateClass": 14,
       "national": null
     },
     "stats": {
@@ -7650,7 +7650,7 @@
     },
     "rankings": {
       "stateOverall": 88,
-      "stateClass": 14,
+      "stateClass": 15,
       "national": null
     },
     "stats": {
@@ -7763,7 +7763,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 111,
+      "stateOverall": 114,
       "stateClass": 19,
       "national": null
     },
@@ -7820,8 +7820,8 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 52,
-      "stateClass": 6,
+      "stateOverall": 57,
+      "stateClass": 7,
       "national": null
     },
     "stats": {
@@ -7877,7 +7877,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 119,
+      "stateOverall": 118,
       "stateClass": 21,
       "national": null
     },
@@ -8105,7 +8105,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 159,
+      "stateOverall": 158,
       "stateClass": 24,
       "national": null
     },
@@ -8219,7 +8219,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 94,
+      "stateOverall": 93,
       "stateClass": 17,
       "national": null
     },
@@ -8276,7 +8276,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 93,
+      "stateOverall": 92,
       "stateClass": 16,
       "national": null
     },
@@ -8789,7 +8789,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 26,
+      "stateOverall": 25,
       "stateClass": 2,
       "national": null
     },
@@ -8846,7 +8846,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 96,
+      "stateOverall": 95,
       "stateClass": 10,
       "national": null
     },
@@ -9017,7 +9017,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 117,
+      "stateOverall": 116,
       "stateClass": 13,
       "national": null
     },
@@ -9074,7 +9074,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 118,
+      "stateOverall": 119,
       "stateClass": 14,
       "national": null
     },
@@ -9131,8 +9131,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 67,
-      "stateClass": 5,
+      "stateOverall": 70,
+      "stateClass": 6,
       "national": null
     },
     "stats": {
@@ -9188,8 +9188,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 42,
-      "stateClass": 3,
+      "stateOverall": 45,
+      "stateClass": 4,
       "national": null
     },
     "stats": {
@@ -9302,8 +9302,8 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 68,
-      "stateClass": 6,
+      "stateOverall": 41,
+      "stateClass": 3,
       "national": null
     },
     "stats": {
@@ -9359,7 +9359,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 144,
+      "stateOverall": 145,
       "stateClass": 20,
       "national": null
     },
@@ -9416,7 +9416,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 97,
+      "stateOverall": 96,
       "stateClass": 11,
       "national": null
     },
@@ -9473,8 +9473,8 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 47,
-      "stateClass": 4,
+      "stateOverall": 48,
+      "stateClass": 5,
       "national": null
     },
     "stats": {
@@ -9758,7 +9758,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 86,
+      "stateOverall": 83,
       "stateClass": 8,
       "national": null
     },
@@ -10157,8 +10157,8 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 7,
-      "stateClass": 1,
+      "stateOverall": 19,
+      "stateClass": 2,
       "national": null
     },
     "stats": {
@@ -10328,8 +10328,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 32,
-      "stateClass": 4,
+      "stateOverall": 29,
+      "stateClass": 3,
       "national": null
     },
     "stats": {
@@ -10385,7 +10385,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 109,
+      "stateOverall": 108,
       "stateClass": 17,
       "national": null
     },
@@ -10442,7 +10442,7 @@
       "losses": 0
     },
     "rankings": {
-      "stateOverall": 34,
+      "stateOverall": 33,
       "stateClass": 5,
       "national": null
     },
@@ -10613,8 +10613,8 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 19,
-      "stateClass": 2,
+      "stateOverall": 16,
+      "stateClass": 1,
       "national": null
     },
     "stats": {
@@ -10670,7 +10670,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 71,
+      "stateOverall": 69,
       "stateClass": 11,
       "national": null
     },
@@ -10727,7 +10727,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 75,
+      "stateOverall": 74,
       "stateClass": 12,
       "national": null
     },
@@ -10841,7 +10841,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 57,
+      "stateOverall": 56,
       "stateClass": 9,
       "national": null
     },
@@ -10898,7 +10898,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 177,
+      "stateOverall": 176,
       "stateClass": 22,
       "national": null
     },
@@ -10955,7 +10955,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 108,
+      "stateOverall": 107,
       "stateClass": 16,
       "national": null
     },
@@ -11012,8 +11012,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 29,
-      "stateClass": 3,
+      "stateOverall": 32,
+      "stateClass": 4,
       "national": null
     },
     "stats": {
@@ -11069,7 +11069,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 56,
+      "stateOverall": 55,
       "stateClass": 8,
       "national": null
     },
@@ -11126,7 +11126,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 82,
+      "stateOverall": 79,
       "stateClass": 13,
       "national": null
     },
@@ -11240,7 +11240,7 @@
       "losses": 9
     },
     "rankings": {
-      "stateOverall": 244,
+      "stateOverall": 245,
       "stateClass": 24,
       "national": null
     },
@@ -11297,7 +11297,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 130,
+      "stateOverall": 131,
       "stateClass": 18,
       "national": null
     },
@@ -11411,7 +11411,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 145,
+      "stateOverall": 144,
       "stateClass": 20,
       "national": null
     },
@@ -11468,7 +11468,7 @@
       "losses": 8
     },
     "rankings": {
-      "stateOverall": 91,
+      "stateOverall": 90,
       "stateClass": 15,
       "national": null
     },
@@ -11639,7 +11639,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 9,
+      "stateOverall": 8,
       "stateClass": 7,
       "national": null
     },
@@ -11696,7 +11696,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 40,
+      "stateOverall": 39,
       "stateClass": 17,
       "national": null
     },
@@ -11810,8 +11810,8 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 4,
-      "stateClass": 4,
+      "stateOverall": 5,
+      "stateClass": 5,
       "national": null
     },
     "stats": {
@@ -11924,7 +11924,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 8,
+      "stateOverall": 7,
       "stateClass": 6,
       "national": null
     },
@@ -12152,7 +12152,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 46,
+      "stateOverall": 47,
       "stateClass": 21,
       "national": null
     },
@@ -12323,7 +12323,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 20,
+      "stateOverall": 21,
       "stateClass": 12,
       "national": null
     },
@@ -12380,8 +12380,8 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 5,
-      "stateClass": 5,
+      "stateOverall": 4,
+      "stateClass": 4,
       "national": null
     },
     "stats": {
@@ -12608,7 +12608,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 74,
+      "stateOverall": 73,
       "stateClass": 22,
       "national": null
     },
@@ -12665,7 +12665,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 41,
+      "stateOverall": 42,
       "stateClass": 18,
       "national": null
     },
@@ -12722,7 +12722,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 140,
+      "stateOverall": 139,
       "stateClass": 24,
       "national": null
     },
@@ -12836,7 +12836,7 @@
       "losses": 9
     },
     "rankings": {
-      "stateOverall": 137,
+      "stateOverall": 136,
       "stateClass": 23,
       "national": null
     },
@@ -12893,7 +12893,7 @@
       "losses": 10
     },
     "rankings": {
-      "stateOverall": 165,
+      "stateOverall": 164,
       "stateClass": 25,
       "national": null
     },
@@ -13007,7 +13007,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 114,
+      "stateOverall": 113,
       "stateClass": 4,
       "national": null
     },
@@ -13064,7 +13064,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 102,
+      "stateOverall": 101,
       "stateClass": 1,
       "national": null
     },
@@ -13121,7 +13121,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 103,
+      "stateOverall": 102,
       "stateClass": 2,
       "national": null
     },
@@ -13577,7 +13577,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 138,
+      "stateOverall": 137,
       "stateClass": 5,
       "national": null
     },
@@ -13862,7 +13862,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 63,
+      "stateOverall": 61,
       "stateClass": 2,
       "national": null
     },
@@ -14090,7 +14090,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 78,
+      "stateOverall": 76,
       "stateClass": 3,
       "national": null
     },
@@ -14375,7 +14375,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 186,
+      "stateOverall": 185,
       "stateClass": 9,
       "national": null
     },
@@ -14489,7 +14489,7 @@
       "losses": 7
     },
     "rankings": {
-      "stateOverall": 169,
+      "stateOverall": 168,
       "stateClass": null,
       "national": null
     },
@@ -14603,7 +14603,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 215,
+      "stateOverall": 213,
       "stateClass": null,
       "national": null
     },
@@ -14717,7 +14717,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 21,
+      "stateOverall": 20,
       "stateClass": 5,
       "national": null
     },
@@ -14774,7 +14774,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 10,
+      "stateOverall": 9,
       "stateClass": 2,
       "national": null
     },
@@ -14831,7 +14831,7 @@
       "losses": 1
     },
     "rankings": {
-      "stateOverall": 33,
+      "stateOverall": 34,
       "stateClass": 6,
       "national": null
     },
@@ -14888,7 +14888,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 16,
+      "stateOverall": 15,
       "stateClass": 4,
       "national": null
     },
@@ -15002,7 +15002,7 @@
       "losses": 2
     },
     "rankings": {
-      "stateOverall": 65,
+      "stateOverall": 63,
       "stateClass": 7,
       "national": null
     },
@@ -15059,7 +15059,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 151,
+      "stateOverall": 150,
       "stateClass": 14,
       "national": null
     },
@@ -15116,7 +15116,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 124,
+      "stateOverall": 123,
       "stateClass": null,
       "national": null
     },
@@ -15230,7 +15230,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 76,
+      "stateOverall": 75,
       "stateClass": 9,
       "national": null
     },
@@ -15401,7 +15401,7 @@
       "losses": 4
     },
     "rankings": {
-      "stateOverall": 15,
+      "stateOverall": 14,
       "stateClass": 3,
       "national": null
     },
@@ -15572,7 +15572,7 @@
       "losses": 5
     },
     "rankings": {
-      "stateOverall": 128,
+      "stateOverall": 127,
       "stateClass": 12,
       "national": null
     },
@@ -15629,7 +15629,7 @@
       "losses": 3
     },
     "rankings": {
-      "stateOverall": 73,
+      "stateOverall": 72,
       "stateClass": 8,
       "national": null
     },
@@ -15686,7 +15686,7 @@
       "losses": 6
     },
     "rankings": {
-      "stateOverall": 112,
+      "stateOverall": 111,
       "stateClass": null,
       "national": null
     },
@@ -15743,7 +15743,7 @@
       "losses": 10
     },
     "rankings": {
-      "stateOverall": 148,
+      "stateOverall": 147,
       "stateClass": 13,
       "national": null
     },
